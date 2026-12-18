@@ -4,11 +4,11 @@ A collaborative Excel mini-database and management reporting project that transf
 
 ## Team & Roles
 
-| Member | Student ID | Role | Key Focus | Share |
-| :--- | :--- | :--- | :--- | :--- |
-| Ria Chahar | N10029290 | Coordinator & Data Quality Lead | Database design, cleaning, quality log, report integration | 34% |
-| Jason Thai | N01436507 | Analysis & Reporting Lead | PivotTables, PivotCharts, KPIs, dashboard, report findings | 33% |
-| Mulatu Yohannes Nanusha | N10036500 | Validation & Automation Lead | Data validation, `XLOOKUP`, `LineTotal` formulas, missing-value handling | 33% |
+| Member | Role | Key Focus | Share |
+| :--- | :--- | :--- | :--- |
+| Ria Chahar | Coordinator & Data Quality Lead | Database design, cleaning, quality log, report integration | 34% |
+| Jason Thai | Analysis & Reporting Lead | PivotTables, PivotCharts, KPIs, dashboard, report findings | 33% |
+| Mulatu Yohannes Nanusha | Validation & Automation Lead | Data validation, `XLOOKUP`, `LineTotal` formulas, missing-value handling | 33% |
 
 ## Repository Contents
 
